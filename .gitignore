@@ -1,0 +1,59 @@
+# Virtual env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets (never commit)
+.env
+.env.local
+.env.production
+
+# Tooling / caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local editor metadata
+.cursor/
+
+# --- Project: generated ML artifacts (rebuild via pipeline) ---
+features.csv
+artifacts/
+catboost_info/
+
+# Legacy (если остались в корне после миграции)
+*.pkl
+shap_summary_*.png
+control_charts.json
+feature_names.json
+
+# Vector index cache (if persisted later)
+*.faiss
+*.index
+.cursor/
